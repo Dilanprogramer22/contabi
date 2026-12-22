@@ -682,7 +682,7 @@
       } catch (err) {
         console.error('Firebase init error:', err);
         if (FIREBASE_CONFIG) {
-          alert('No se pudo conectar: revisa internet, el correo y la contraseña.');
+          alert('Error: ' + (err.code || err.message));
           location.reload();
           return;
         }
